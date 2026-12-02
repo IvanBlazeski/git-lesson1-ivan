@@ -8,3 +8,5 @@ A calculator, commit by commit
 - subtract
 - devide
 - multiply
+
+Made while learning Git
