@@ -16,3 +16,6 @@ def power(a,b):
 
 def modulo(a, b):
     return a % b 
+
+def square_root(x):
+    return x ** 0.5
