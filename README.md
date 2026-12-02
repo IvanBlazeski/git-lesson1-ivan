@@ -10,3 +10,7 @@ A calculator, commit by commit
 - multiply
 
 Made while learning Git
+
+# How to run
+
+python3 main.py
